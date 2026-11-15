@@ -1,6 +1,6 @@
 {
-  "name": "Il Pizzaiolo",
-  "short_name": "Il Pizzaiolo",
+  "name": "Buchners Küche",
+  "short_name": "Küche",
   "start_url": "./?launch=1",
   "scope": "./",
   "display": "standalone",

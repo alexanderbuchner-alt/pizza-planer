@@ -1,6 +1,6 @@
 {
-  "name": "Pizza-Planer",
-  "short_name": "Pizza",
+  "name": "Il Pizzaiolo",
+  "short_name": "Il Pizzaiolo",
   "start_url": "./?launch=1",
   "scope": "./",
   "display": "standalone",
